@@ -503,8 +503,8 @@
 
 <script>
   const FORM_URL = "https://forms.gle/zbSuG4Ernog2aZdR6";
-  /* Redirection post-formulaire : dans Google Forms → Paramètres → Présentation
-     → activer « Rediriger vers une URL » et indiquer l'URL complète de merci.html */
+  const MERCI_URL = "https://rapido-recrutement.onrender.com/merci.html";
+  /* Google Forms → Paramètres → Présentation → « Rediriger vers une URL » → coller MERCI_URL */
   document.querySelectorAll('[data-cta]').forEach(a=>{
     a.setAttribute('href', FORM_URL);
     a.setAttribute('target','_blank');
